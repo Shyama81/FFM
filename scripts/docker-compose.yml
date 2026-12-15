@@ -1,0 +1,8 @@
+services:
+  ffm_model_service:
+    image: ffm-recommender 
+    container_name: ffm_model_container
+    ports:
+      - "8081:8000"
+    volumes:
+      - ./resources:/app/resources/

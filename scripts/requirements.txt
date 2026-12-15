@@ -1,0 +1,10 @@
+numpy
+pandas
+torch
+APScheduler
+fastapi
+starlette
+zstandard
+scikit-learn
+optuna
+uvicorn
